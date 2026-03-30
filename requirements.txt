@@ -1,0 +1,2 @@
+# No external Python dependencies required!
+# The script uses the standard library and requires FFmpeg installed on your system.
